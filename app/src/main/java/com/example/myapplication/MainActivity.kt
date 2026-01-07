@@ -21,6 +21,7 @@ import com.example.myapplication.ui.MovieActivity
 import com.example.myapplication.ui.PlayerActivity
 import com.example.myapplication.ui.TextToSpeechActivity
 import com.example.myapplication.ui.VideoRecorderActivity
+import com.example.myapplication.ui.playlist.PlaylistActivity
 
 class MainActivity : ComponentActivity() {
 
@@ -80,6 +81,12 @@ class MainActivity : ComponentActivity() {
                 context.startActivity(Intent(context, AnimationDemoActivity::class.java))
             }) {
                 Text(text = "Go to AnimationDemoActivity")
+            }
+
+            Button(onClick = {
+                context.startActivity(Intent(context, PlaylistActivity::class.java))
+            }) {
+                Text(text = "Go to Playlist")
             }
         }
     }
